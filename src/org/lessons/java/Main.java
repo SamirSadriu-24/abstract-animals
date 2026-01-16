@@ -13,7 +13,7 @@ public class Main {
     public static void main(String[] args) throws Exception {
         System.out.println("________________________________");
 
-        Animal passerotto = new Sparrow();
+        AbstractAnimal passerotto = new Sparrow();
         passerotto.dorme();
         passerotto.mangia();
         passerotto.verso();
@@ -26,7 +26,7 @@ public class Main {
 
         System.out.println("________________________________");
 
-        Animal delfino = new Dolphin();
+        AbstractAnimal delfino = new Dolphin();
         delfino.verso();
         delfino.mangia();
         faiNuotare((INuotante)delfino);

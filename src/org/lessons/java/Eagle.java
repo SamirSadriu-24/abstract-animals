@@ -1,6 +1,6 @@
 package org.lessons.java;
 
-public class Eagle extends Animal implements IVolante {
+public class Eagle extends AbstractAnimal implements IVolante {
     @Override
     public void mangia() {
         System.out.println("L'aquila mangia conigli e lepri");

@@ -1,6 +1,6 @@
 package org.lessons.java;
 
-public abstract class Animal {
+public abstract class AbstractAnimal {
 
     public void dorme(){
         System.out.println("Zzz...");

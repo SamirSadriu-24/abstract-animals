@@ -1,6 +1,6 @@
 package org.lessons.java;
 
-public class Dolphin extends Animal implements INuotante{
+public class Dolphin extends AbstractAnimal implements INuotante{
     @Override 
     public void mangia(){
         System.out.println("Il Delfino mangia delle sardine");
