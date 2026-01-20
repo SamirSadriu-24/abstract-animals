@@ -1,45 +1,37 @@
 package org.lessons.java;
 
 public class Main {
-    
-    public static void faiVolare(IVolante animale){
+
+    public static void faiVolare(IVolante animale) {
         animale.vola();
     }
 
-    public static void faiNuotare(INuotante animale){
+    public static void faiNuotare(INuotante animale) {
         animale.nuota();
     }
-    
+
     public static void main(String[] args) throws Exception {
         System.out.println("________________________________");
 
-        AbstractAnimal passerotto = new Sparrow();
+        AbstractAnimal passerotto = new Sparrow("Passerotto", 0.34);
+        System.out.println("Nome scientifico: " + ((Sparrow) passerotto).getScientificName());
+        System.out.println("Nome comune: " + passerotto.getNomeComune());
         passerotto.dorme();
         passerotto.mangia();
         passerotto.verso();
-        faiVolare((IVolante)passerotto);
+        faiVolare((IVolante) passerotto);
 
         System.out.println("________________________________");
 
-        IVolante passerotto2 = new Sparrow();
-        faiVolare(passerotto2);
-
-        System.out.println("________________________________");
-
-        AbstractAnimal delfino = new Dolphin();
+        AbstractAnimal delfino = new Dolphin("Delfino", 100);
+        System.out.println("Nome scientifico: " + ((Dolphin) delfino).getScientificName());
+        System.out.println("Nome comune: " + delfino.getNomeComune());
         delfino.verso();
         delfino.mangia();
-        faiNuotare((INuotante)delfino);
+        faiNuotare((INuotante) delfino);
 
         System.out.println("________________________________");
 
-        INuotante delfino2 = new Dolphin();
-        faiNuotare(delfino2);
-
-        System.out.println("________________________________");
-
-        
     }
-    
-    
+
 }

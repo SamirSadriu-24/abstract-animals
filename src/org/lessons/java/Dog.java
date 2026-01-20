@@ -1,6 +1,10 @@
 package org.lessons.java;
 
-public class Dog extends AbstractAnimal{
+public class Dog extends AbstractAnimal {
+
+    public Dog(String nomeComune, double pesoInKg) {
+        super(nomeComune, "Canis lupus familiaris", pesoInKg);
+    }
 
     @Override
     public void verso() {
@@ -11,6 +15,5 @@ public class Dog extends AbstractAnimal{
     public void mangia() {
         System.out.println("Il cane mangia delle crocchette e della carne!");
     }
-    
 
 }
